@@ -1,0 +1,240 @@
+
+        :root{
+             --change-colour:green;
+        }
+        /* to create a css variable */
+        
+
+        body{
+            background-color: rgb(255, 255, 255);
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            position: relative;
+           
+        }
+
+        .green-text{
+          
+            color:var(--change-colour) !important;
+            font-size: 50px ; 
+        }
+        .blue-text{
+            color: blue;
+            font-size: 50px;
+        }
+
+        [type='radio']{
+            padding-right: 20px;
+            
+        }
+
+        .black-text{
+            color:#000000;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            border: 2px solid black;
+            border-radius: 20px;
+            background-color:var(--change-colour) ;
+            padding: 20px 10px 20px 40px;
+            margin: -1px;
+        }
+        .larger-image{
+            width: 200px;
+        }
+
+        .d1 {background: blue;
+          
+            grid-area: header;
+       
+        }
+        .d2 {background: rgb(43, 255, 1);
+        grid-area: content;}
+        .d3 {background: rgb(225, 105, 7);
+         grid-area:advert;
+        }
+        .d4 {background: rgb(255, 0, 162);
+            grid-area: footer;
+            }
+        .d5 {background: rgb(0, 0, 0);
+         
+        }
+
+        .container{
+            display: grid;
+            border: 2px solid red;
+            grid-template-columns: 1fr;
+            grid-template-rows: repeat(5,200px);
+           grid-gap: 20px 10px;
+           grid-template-areas:
+            "header "
+            "advert "
+            "content"
+            "footer ";
+          
+        }
+        .container2{
+            display: grid;
+            border: 2px solid red;
+            grid-template-columns: repeat(auto-fit,minmax(100px,1fr)) ;
+            grid-template-rows: 200px 200px;
+           grid-gap: 20px 10px;
+           grid-template-areas:
+            "header header here"
+            "advert content content"
+            "footer footer footer"; 
+          
+        }
+        .top-bar{
+            font-size: 20px;
+            background-color: rgb(255, 255, 255);
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 0px 2px;
+            margin: 0px;
+            position:fixed;
+            
+            color: rgb(0, 0, 255);
+            width: 100%;
+            top: 0px;
+            z-index: 1;
+        }
+       nav ul a{
+         color: blue;
+         text-decoration: none;
+         padding-left:15px;
+         font-weight: 600;
+        
+
+       }
+       button{
+        border:none;
+        padding: 5px;
+        border-radius: 20px;
+        font-size: 18px;
+        font-weight:700;
+        width:auto;
+         padding: 5px 15px;
+        background: rgba(0, 19, 230, 0.518);
+        color: rgb(255, 255, 255);
+        transition: 0.25s ease-in;
+        margin-left: 10px;
+         box-shadow: 1px 1px 8px 1px rgba(0, 0, 255, 0.251);
+        width: auto;
+       }
+      
+       .sign-in{
+        background: none;
+        color: rgb(73, 73, 189);
+        box-shadow: 1px 1px 8px 1px rgba(0, 0, 255, 0.251);
+        width: auto;
+        padding: 5px 15px;
+       }
+       .sign-in:hover{
+        color: white;
+       }
+       button:hover{
+        background: rgb(98, 98, 252);
+        font-size: 20px;
+       }
+       .intro{
+        display: flex;
+        justify-content: center;
+        align-self: center;
+        border-radius: 10px;
+        color: rgb(16, 16, 255);
+         font-size:30px;
+         width:auto;
+         background-image:linear-gradient( to top, rgba(0, 0, 0, 0.461) ,white);
+         margin: 10px 5px 100px 5px;
+         padding: 10px;
+         position: relative;
+         top: 100px;
+         height: 100%; 
+       }
+       /* .hello{
+        background: blue;
+        color: white;
+        padding: 10px;
+        border-radius: 10px;
+        
+       } */
+       .hello::after{
+        content:'hello!!!';
+        background: blue;
+        color: white;
+        padding: 10px;
+        border-radius: 10px;
+        animation: ani 10s ease-in 2 forwards ;
+       }
+
+       @keyframes ani {
+           0%{
+            content: 'holla!!!';
+           }
+           25%{
+            content:'how far!!!';
+           }
+           50%{
+                content: 'nihao!!!';
+           }
+           75%{
+             content: 'namaste!!!';
+           }
+           100%{
+             content: 'hello!!!';
+           }
+       }
+
+       @media (max-width:500px) {
+
+        .intro{
+        display: flex;
+        justify-content: center;
+        align-self: center;
+        border-radius: 10px;
+        color: rgb(16, 16, 255);
+         font-size:20px;
+         width:auto;
+         background-image:linear-gradient( to top, rgba(53, 53, 222, 0.546) ,white);
+         margin: 10px 5px 100px 5px;
+         padding: 10px;
+         position: relative;
+         top: 100px;
+       }
+
+        .top-bar{
+            font-size: 15px;
+            background-color: rgb(255, 255, 255);
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 0px 2px;
+            margin: 0px;
+            position:fixed;
+            
+            color: rgb(0, 0, 255);
+            width: 100%;
+            top: 0px;
+            z-index: 1;
+        }
+         button{
+        border:none;
+        padding: 5px;
+        border-radius: 20px;
+        font-size: 15px;
+        font-weight:700;
+        width:auto;
+         padding: 5px 10px;
+        background: rgba(0, 19, 230, 0.518);
+        color: rgb(255, 255, 255);
+        transition: 0.25s ease-in;
+        margin-left: 10px;
+       }
+         .container{
+            grid-template-areas: 
+            "header content"
+            "header advert"
+            "footer footer";
+         }
+       }

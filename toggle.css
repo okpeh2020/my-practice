@@ -1,0 +1,144 @@
+/* dark mode with css */
+body{
+    padding: 0px;
+    margin: 0px;
+    background: rgb(255, 255, 255);
+    transition: all .5s ease-in;
+
+}
+/* to center the toggle */
+.toggle-c{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background:transparent;
+    transition: all .5s ease-in;
+    
+}
+/* the ball in the toggle */
+.toggle-switch{
+    width: 60px;
+    height: 60px;
+    background: rgb(0, 0, 0);
+    border-radius: 50%;
+    margin:0px;
+    /* position: absolute; */
+    align-self: center;
+    transition: all .5s ease-in;
+}
+/* the label that house the ball */
+label{
+    cursor: pointer;
+    display: flex;
+    width: 120px;
+    height: 60px;
+    border: 5px solid;
+    justify-content: start;
+    align-items: center;
+    padding: 2px 5px;
+    border-radius:40px;
+    position: relative;
+    background: white;
+     transition: all .5s ease-in;
+     
+}
+/* the input this is the main guy  */
+.toggle-input{
+    display: none;
+}
+/* the reason why his the main guy */
+.toggle-input:checked~.toggle-switch{
+     transform: translateX(calc(120px * 1.5/3));
+     background: rgb(255, 255, 255);
+     
+}
+/* another reason */
+label:has(.toggle-input:checked){
+    background: black;
+    border: 5px  solid rgb(255, 255, 255);
+}
+/* another reasin all this works because of him */
+body:has(.toggle-input:checked){
+    background: rgb(0, 0, 0);
+    color: white;
+   
+}
+
+.card-c{
+   
+    width:80%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+.cardb{
+ border: 2px  solid rgb(0, 0, 0);
+ height: auto;
+ width: 150px;
+ height: calc(200px*7/6);
+ border-radius: 5px;
+ padding: 5px 5px 5px 5px;
+ display: grid;
+ align-self: center;
+}
+.fors1{
+    font-size: 18px;
+    align-self: center;
+    margin: 0px 0px 0px 10px;
+}
+.bigs{
+    justify-self: center;
+    font-size: 60px; ! important
+}
+.fors2{
+    font-size: 20px;
+    align-self: center;
+    justify-self: end;
+    margin: 0px 10px 0px 0px;
+    transform: rotate(180deg);
+}
+
+.fors1>div:first-child{
+    color: blue;
+    padding-right: 2px;
+}
+.fors2>div:first-child{
+    color: blue;
+    margin: 0px;
+}
+/* for card-2 */
+.cardc2{
+    display: flex;
+    justify-content: center;
+}
+.icardc2{
+    border: 2px solid black ;
+    height: 250px;
+    width: calc(250px*2/3);
+    border-radius: 5px;
+    display: grid;
+    grid-template-columns: 10% 80% 10%;
+    padding: 10px;
+    color: red;
+}
+.ast , .asb{
+    font-size: 30px;
+    padding: 0px;
+}
+.asb , .hb{
+    transform: rotate(180deg);
+}
+.fourh{
+    font-size: 90px;
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    align-content: center;
+    text-align: center;
+}
+
+
+
+

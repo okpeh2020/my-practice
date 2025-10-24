@@ -1,0 +1,111 @@
+.fcontainer{
+    width: 100%;
+    background: bisque;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+.c2{
+    background: black;
+    width: 50%;
+    height: 5%;
+    border-radius: 20px;
+    overflow-x: hidden;
+    padding: 5px;
+}
+
+.content{
+    width: 25%;
+    height: 100%;
+    background: rgb(255, 0, 0);
+    border-radius: 20px;
+    animation: loading 20s ease 1s forwards   ;
+}
+
+.content2{
+    width: 50%;
+    height: 100%;
+    background: rgb(255, 115, 0);
+    border-radius: 20px;
+}
+.content3{
+    width: 75%;
+    height: 100%;
+    background:  rgb(34, 0, 255);
+    border-radius: 20px;
+}
+.content4{
+     width: 100%;
+    height: 100%;
+    background: rgb(0, 255, 4);
+    border-radius: 20px;
+}
+@keyframes loading {
+   0%{
+    width: 1%;
+    border-radius: 20px 0px 0px 20px;
+    opacity: ;
+   }
+   25%{
+    width: 25%;
+   }
+   50%{
+    width: 50%;
+    background: orange
+   }
+   75%{
+     width: 75%;
+    background: rgb(0, 30, 255)
+   }
+   100%{
+     width: 100%;
+    background: rgb(0, 255, 26)
+   }
+
+}
+/* for flipping card */
+.fliper-c{
+    width: 100%;
+    height:80vh;
+    background: peachpuff;
+    display: flex;
+    justify-content: center;
+    align-items: f;
+    perspective: 1000px; /* this defines the space in which the 3d object is placed */
+}
+.fliper{
+    width: 50%;
+    background: black;
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 1s ease-in; 
+    transform-style: preserve-3d;/*the 3d guy*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transform: rotatex(10deg);
+   
+    box-shadow: 0px 0px 18px 0px rgb(0, 0, 0);
+
+}
+.front , .back{
+    backface-visibility: hidden;/* to hide thwe other face of the card when turned*/
+}
+.back{
+    transform: rotateY(180deg);
+    ;
+    position: absolute;/*i used this to center the text on the other side of the div*/
+}
+.fliper:hover{
+    scale:1.5;
+     box-shadow: 0px 0px 18px 0px rgb(0, 0, 0,.5);
+    transform: rotateY(180deg);
+      width: 100%;
+    height:100vh;
+   
+}

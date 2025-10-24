@@ -1,0 +1,124 @@
+body{
+    text-align: center;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.todo{
+    width:500px;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.input-text{
+    border: 2px solid;
+    padding: 10px;
+    border-radius: 1000px;
+    width: 100%;
+    max-width: 500px;
+    outline: none;
+    margin-right: 10px;
+    font-size: 20px;
+    flex-grow: 0;
+    box-sizing: border-box;
+}
+input[type="text"]:focus{
+   box-shadow: 0px 0px 8px 0px ;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width:100%;
+    max-width:500px;
+    box-sizing: border-box;
+}
+button{
+    padding: 10px;
+    margin-top: 10px;
+    width: 100%;
+    border-radius: 1000px;
+    color: white;
+    background: black;
+    font-weight: 900;
+}
+.add-btn{
+    position: absolute;
+    width: auto;
+    margin: 10px;
+    right: 0%;
+    border: none;
+    padding: 10px 12px 10px 10px;
+    cursor: pointer;
+}
+.timer{
+    position: absolute;
+    width: auto;
+    margin: 10px;
+    right: 10%;
+    border: none;
+    padding: 10px 12px 10px 10px;
+    cursor: pointer;
+}
+.del{
+    background-color: rgb(0, 0, 0);
+    width: 30px;
+    height: 30px;
+    font-size: 18px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    padding:15px;
+    margin-bottom: 10px;
+    position: absolute;
+    right: 3%;
+    
+}
+
+p{
+  margin: 0px;
+  padding: 10px;
+  font-size: 20px;
+}
+input[ type="checkbox"]{
+    margin-right: 15px;
+    padding: 1px;
+    accent-color: black;
+}
+input:checked{
+    background: black;
+    opacity: 0.5;
+}
+input:checked~.list-text{
+     text-decoration: line-through;
+     color: gray;
+}
+ul{
+    width: 100%;
+    position: relative;
+    padding: 10px;
+ 
+    
+}
+ul .list-item{
+    list-style: none;
+    display: flex;
+    justify-content: ;
+    align-items: center;
+    border: 2px solid;
+    background: rgba(0, 0, 0, 0.062);
+    border-radius: 1000px;
+    margin-bottom: 5px;
+    overflow-x: hidden;
+    font-size: 20px;
+    color: black;
+}
